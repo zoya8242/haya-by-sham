@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Haya By Sham - Elegant & Modest Fashion</title>
+    <meta name="description"
+        content="Discover our premium collection of modest Burqas and Abayas. Elegant, comfortable, and stylish designs for the modern Muslim woman.">
+
+    <link rel="stylesheet" href="index.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo"><i class="fas fa-star-and-crescent"
+                    style="color: var(--accent); margin-right: 8px;"></i>Haya By Sham</a>
+            <div class="mobile-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="collection.html">Collection</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="cart-icon-btn" onclick="openCart()">
+                <i class="fas fa-shopping-bag"></i>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero"
+            style="background: linear-gradient(rgba(160, 141, 141, 0.85), rgba(218, 189, 189, 0.85)), url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMRflnmtbrEablESnzft-oh1ngqXD88Q0sfQ&s'); background-size: cover; background-position: center;">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 style="color: var(--primary);">Elegant & Modest <span>Burqa Collection</span></h1>
+                    <p style="color: var(--primary);">Experience the perfect blend of tradition and modern elegance.
+                        Premium
+                        fabrics designed for comfort and grace.</p>
+                    <div class="hero-btns">
+                        <a href="collection.html" class="btn">View Collection</a>
+                        <a href="#about" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Collection -->
+        <section class="featured">
+            <div class="container">
+                <span class="section-subtitle">New Arrivals</span>
+                <h2 class="section-title">Trending Styles</h2>
+
+                <div class="product-grid">
+                    <!-- Product 1 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="data:image/jpeg;base64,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"
+                                alt="Black Niqab">
+                        </div>
+                        <div class="product-info">
+                            <h3>Classic Black Nidha Abaya</h3>
+                            <div class="product-meta">Premium Nidha Fabric • All Sizes</div>
+                            <div class="product-btns">
+                                <button class="btn-buy" onclick="buyNow('Classic Black Nidha Abaya')">Buy Now</button>
+                                <button class="btn-cart"
+                                    onclick="addToCart('Classic Black Nidha Abaya', 4500, this)">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlwokQZ2yHwVNl43xHXVPj5cDlMC3BM9rqcA&s"
+                                alt="Beige Abaya">
+                        </div>
+                        <div class="product-info">
+                            <h3>Beige Butterfly Style</h3>
+                            <div class="product-meta">Georgette Fabric • Free Size</div>
+                            <div class="product-btns">
+                                <button class="btn-buy" onclick="buyNow('Beige Butterfly Style')">Buy Now</button>
+                                <button class="btn-cart" onclick="addToCart('Beige Butterfly Style', 3500, this)">Add to
+                                    Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlwokQZ2yHwVNl43xHXVPj5cDlMC3BM9rqcA&s  "
+                                alt="Green Abaya">
+                        </div>
+                        <div class="product-info">
+                            <h3>Saudi Crepe Style</h3>
+                            <div class="product-meta">Saudi Crepe • S/M/L/XL</div>
+                            <div class="product-btns">
+                                <button class="btn-buy" onclick="buyNow('Saudi Crepe Style')">Buy Now</button>
+                                <button class="btn-cart" onclick="addToCart('Saudi Crepe Style', 4500, this)">Add to
+                                    Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="text-align: center; margin-top: 3rem;">
+                    <a href="collection.html" class="btn btn-outline">View All Products</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section (Merged) -->
+        <section id="about" class="about-section" style="background-color: var(--bg-secondary);">
+            <div class="container">
+                <div
+                    style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 4rem; align-items: center;">
+                    <div class="about-text">
+                        <span class="section-subtitle"
+                            style="text-align: left; display: inline-block; margin-bottom: 1rem;">Our Story</span>
+                        <h2 class="section-title" style="text-align: left;">Redefining Modest Fashion</h2>
+                        <p style="margin-bottom: 1.5rem; color: var(--text-muted);">
+                            Gulberg Collection was founded with a simple yet powerful vision: to provide women with
+                            clothing that honors tradition while embracing modern elegance. We believe that modesty is a
+                            beautiful expression of identity, and our designs reflect that belief.
+                        </p>
+                        <p style="margin-bottom: 2rem; color: var(--text-muted);">
+                            We source the finest fabrics from around the world—Nidha, Georgette, Chiffon, and Crepe—to
+                            ensure that every piece is breathable, comfortable, and durable.
+                        </p>
+                        <ul style="list-style: none; padding-left: 0; margin-bottom: 2rem;">
+                            <li style="margin-bottom: 0.8rem; display: flex; align-items: center; gap: 10px;">
+                                <i class="fas fa-check-circle" style="color: var(--accent);"></i> Authentic Pakistani &
+                                Saudi Designs
+                            </li>
+                            <li style="margin-bottom: 0.8rem; display: flex; align-items: center; gap: 10px;">
+                                <i class="fas fa-check-circle" style="color: var(--accent);"></i> Premium Quality
+                                Fabrics
+                            </li>
+                            <li style="margin-bottom: 0.8rem; display: flex; align-items: center; gap: 10px;">
+                                <i class="fas fa-check-circle" style="color: var(--accent);"></i> Trusted by Thousands
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&q=80&w=800"
+                            alt="About Gulberg Collection"
+                            style="border-radius: 8px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h2>Haya By Sham</h2>
+                    <p style="opacity: 0.7;">Premium Modest Wear for the elegant woman.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Shop</h3>
+                    <ul>
+                        <li><a href="collection.html">New Arrivals</a></li>
+                        <li><a href="collection.html">Best Sellers</a></li>
+                        <li><a href="collection.html">Abayas</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li><a href="https://wa.me/923062583202"><i class="fab fa-whatsapp"></i> 0306-2583202</a></li>
+                        <li><a href="#"><i class="fab fa-instagram"></i> @hayabysham</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 Haya By Sham. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Sticky Button -->
+    <a href="https://wa.me/923062583202" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Cart Drawer -->
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h3>Your Shopping Cart</h3>
+            <i class="fas fa-times" style="cursor:pointer;" onclick="closeCart()"></i>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Items -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotal">Rs. 0</span>
+            </div>
+            <button class="btn-checkout" onclick="buyNow('Cart Order')">Checkout</button>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+    <script>
+        // Mobile Menu Toggle
+        const menuToggle = document.querySelector('.mobile-toggle');
+        const navLinks = document.querySelector('.nav-links');
+
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            // Change icon
+            const icon = menuToggle.querySelector('i');
+            if (navLinks.classList.contains('active')) {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+            } else {
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            }
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Collection - Haya By Sham</title>
+    <meta name="description"
+        content="Browse our exclusive collection of Pakistani and Saudi Niqabs. Premium modest fashion for every occasion.">
+
+    <link rel="stylesheet" href="index.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo"><i class="fas fa-star-and-crescent"
+                    style="color: var(--accent); margin-right: 8px;"></i>Haya By Sham</a>
+            <div class="mobile-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="collection.html" class="active">Collection</a></li>
+                    <li><a href="index.html#about">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="cart-icon-btn" onclick="openCart()">
+                <i class="fas fa-shopping-bag"></i>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1>Niqab & Abaya Collection</h1>
+                <p>Authentic Pakistani & Saudi Styles. Elegant, Comfortable, and Modest.</p>
+            </div>
+        </section>
+
+        <!-- Product Grid -->
+        <section class="collection" style="padding-top: 0;">
+            <div class="container">
+                <div class="product-grid">
+
+                    <!-- Product 1 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="WhatsApp Image 2026-02-01 at 9.23.14 PM.jpeg" alt="Pakistani Layered Niqab">
+                        </div>
+                        <div class="product-info">
+                            <h3>Pakistani Layered Niqab</h3>
+                            <div class="product-meta">Georgette • Full Coverage</div>
+                            <p style="color:var(--accent); font-weight:600; margin-bottom:10px;">Rs. 3,500</p>
+                            <div class="product-btns">
+                                <button class="btn-buy" onclick="buyNow('Pakistani Layered Niqab')">Buy Now</button>
+                                <button class="btn-cart" onclick="addToCart('Pakistani Layered Niqab', 3500, this)">Add
+                                    to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR63Cmz-YPx1QSuDCgeWkufycbVUdptcBUuyA&s"
+                                alt="Saudi Patti Niqab">
+                        </div>
+                        <div class="product-info">
+                            <h3>Saudi Patti Niqab</h3>
+                            <div class="product-meta">Premium Nidha • Eye Opening</div>
+                            <p style="color:var(--accent); font-weight:600; margin-bottom:10px;">Rs. 4,200</p>
+                            <div class="product-btns">
+                                <button class="btn-buy" onclick="buyNow('Saudi Patti Niqab')">Buy Now</button>
+                                <button class="btn-cart" onclick="addToCart('Saudi Patti Niqab', 4200, this)">Add to
+                                    Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="data:image/jpeg;base64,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"
+                                alt="Classic Black Lavia Niqab">
+                        </div>
+                        <div class="product-info">
+                            <h3>Classic Black Saudi Niqab</h3>
+                            <div class="product-meta">Saudi Crepe • Breathable</div>
+                            <p style="color:var(--accent); font-weight:600; margin-bottom:10px;">Rs. 3,800</p>
+                            <div class="product-btns">
+                                <button class="btn-buy" onclick="buyNow('Classic Black Saudi Niqab')">Buy Now</button>
+                                <button class="btn-cart"
+                                    onclick="addToCart('Classic Black Saudi Niqab', 3800, this)">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 4 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="data:image/jpeg;base64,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"
+                                alt="Pack of three Matching hijab">
+                        </div>
+                        <div class="product-info">
+                            <h3>Pack of three matching niqabs</h3>
+                            <div class="product-meta">Chiffon Layers • Extra Modesty</div>
+                            <p style="color:var(--accent); font-weight:600; margin-bottom:10px;">Rs. 5,000</p>
+                            <div class="product-btns">
+                                <button class="btn-buy" onclick="buyNow('Pack of three matching niqabs')">Buy
+                                    Now</button>
+                                <button class="btn-cart"
+                                    onclick="addToCart('Pack of three matching niqabs', 5000, this)">Add to
+                                    Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 5 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLeGM0e-UKV7etHWexg3rh_HFLxzvl_a1fRQ&s"
+                                alt="Embroidered Abaya">
+                        </div>
+                        <div class="product-info">
+                            <h3>Embroidered Abaya & Niqab</h3>
+                            <div class="product-meta">Set of 2 • Fancy Occasion</div>
+                            <p style="color:var(--accent); font-weight:600; margin-bottom:10px;">Rs. 6,500</p>
+                            <div class="product-btns">
+                                <button class="btn-buy" onclick="buyNow('Embroidered Abaya & Niqab')">Buy Now</button>
+                                <button class="btn-cart"
+                                    onclick="addToCart('Embroidered Abaya & Niqab', 6500, this)">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 6 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="data:image/jpeg;base64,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"
+                                alt="Abayas Full Set">
+                        </div>
+                        <div class="product-info">
+                            <h3>Abayas Full Set</h3>
+                            <div class="product-meta">Luxury Silk • Custom Fit</div>
+                            <p style="color:var(--accent); font-weight:600; margin-bottom:10px;">Rs. 12,000</p>
+                            <div class="product-btns">
+                                <button class="btn-buy" onclick="buyNow('Abaya Full Set')">Buy Now</button>
+                                <button class="btn-cart" onclick="addToCart('Abaya Full Set', 12000, this)">Add to
+                                    Cart</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h2>Haya By Sham</h2>
+                    <p style="opacity: 0.7;">Premium Pakistani & Saudi Islamic Wear.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Shop</h3>
+                    <ul>
+                        <li><a href="collection.html">New Arrivals</a></li>
+                        <li><a href="collection.html">Niqabs</a></li>
+                        <li><a href="collection.html">Abayas</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li><a href="https://wa.me/923062583202"><i class="fab fa-whatsapp"></i> 0306-2583202</a></li>
+                        <li><a href="#"><i class="fab fa-instagram"></i> @hayabysham</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 Haya By Sham. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Order Modal -->
+    <div class="modal-overlay" id="orderModal">
+        <div class="modal-content">
+            <i class="fas fa-times close-modal" onclick="closeModal()"></i>
+
+            <div id="modalForm">
+                <h2 class="modal-title">Complete Your Order</h2>
+                <p class="modal-subtitle">Product: <span id="productName"
+                        style="color: var(--primary); font-weight: 600;"></span></p>
+
+                <form onsubmit="placeOrder(event)">
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Phone Number</label>
+                        <input type="tel" placeholder="0300-1234567" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Delivery Address</label>
+                        <textarea rows="3" placeholder="Complete address for delivery" required></textarea>
+                    </div>
+                    <button type="submit" class="btn" style="width: 100%;">Confirm Order</button>
+                </form>
+            </div>
+
+            <!-- Success State -->
+            <div id="modalSuccess" class="success-message">
+                <div class="success-icon">
+                    <i class="fas fa-check"></i>
+                </div>
+                <h2 style="font-size: 1.5rem; margin-bottom: 0.5rem;">Order Placed!</h2>
+                <p style="color: var(--text-muted); margin-bottom: 1.5rem;">Thank you for your order. We will contact
+                    you shortly for confirmation.</p>
+                <button class="btn btn-outline" onclick="closeModal()">Continue Shopping</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- WhatsApp Sticky Button -->
+    <a href="https://wa.me/923062583202" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Cart Drawer -->
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h3>Your Shopping Cart</h3>
+            <i class="fas fa-times" style="cursor:pointer;" onclick="closeCart()"></i>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Items -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotal">Rs. 0</span>
+            </div>
+            <button class="btn-checkout" onclick="buyNow('Cart Order')">Checkout</button>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+    <script>
+        // Mobile Menu Toggle
+        const menuToggle = document.querySelector('.mobile-toggle');
+        const navLinks = document.querySelector('.nav-links');
+
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            const icon = menuToggle.querySelector('i');
+            if (navLinks.classList.contains('active')) {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+            } else {
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            }
+        });
+
+        // Modal Logic
+        const modal = document.getElementById('orderModal');
+        const productSpan = document.getElementById('productName');
+        const formDiv = document.getElementById('modalForm');
+        const successDiv = document.getElementById('modalSuccess');
+
+        function openModal(product) {
+            productSpan.innerText = product;
+            formDiv.style.display = 'block';
+            successDiv.style.display = 'none';
+            modal.classList.add('active');
+        }
+
+        function closeModal() {
+            modal.classList.remove('active');
+        }
+
+        function placeOrder(event) {
+            event.preventDefault();
+            // Show success
+            formDiv.style.display = 'none';
+            successDiv.style.display = 'block';
+        }
+
+        // Close modal on outside click
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                closeModal();
+            }
+        });
+    </script>
+</body>
+
+</html>
